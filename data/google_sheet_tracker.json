@@ -5603,7 +5603,7 @@
         "First Preview": "",
         "Leak\nDate": "Feb 1, 2026",
         "OG File Leak Date": "",
-        "Type": "Demo",
+        "Type": "Unknown",
         "Available Length": "Confirmed",
         "Quality": "Not Available",
         "Link(s)": "",
@@ -6968,7 +6968,7 @@
         "First Preview": "",
         "Leak\nDate": "Dec 16, 2025",
         "OG File Leak Date": "",
-        "Type": "Demo",
+        "Type": "Unknown",
         "Available Length": "Confirmed",
         "Quality": "Not Available",
         "Link(s)": "",
@@ -8078,7 +8078,7 @@
         "First Preview": "",
         "Leak\nDate": "Oct 20, 2025",
         "OG File Leak Date": "",
-        "Type": "Demo",
+        "Type": "Unknown",
         "Available Length": "Confirmed",
         "Quality": "Not Available",
         "Link(s)": "",
@@ -8093,7 +8093,7 @@
         "First Preview": "",
         "Leak\nDate": "Oct 20, 2025",
         "OG File Leak Date": "",
-        "Type": "Demo",
+        "Type": "Unknown",
         "Available Length": "Confirmed",
         "Quality": "Not Available",
         "Link(s)": "",
@@ -22425,6 +22425,21 @@
         "Category": "Recent"
     },
     {
+        "Era": "2093",
+        "Name": "\ud83c\udfc6 GODAMNIT [V1]\n(prod. Rex Kudo)\n(GODDAMNIT, Everything)",
+        "Notes\n(Join the Discord if we missed anything)": "Original version of \"GODAMNIT,\" previewed by Yeat in an Instagram Live on March 3, 2024. This version lacks drums. Unconfirmed whether recorded before or after the release of 2093.",
+        "Track Length": "",
+        "File\nDate": "",
+        "First Preview": "Mar 3, 2024",
+        "Leak\nDate": "Mar 3, 2024",
+        "OG File Leak Date": "",
+        "Type": "Unknown",
+        "Available Length": "Partial",
+        "Quality": "Recording",
+        "Link(s)": "https://pillows.su/f/4835b222db76aafe526d5cf57f7b6db0",
+        "Category": "Recent"
+    },
+    {
         "Era": "LYFESTYLE [V2]",
         "Name": "\ud83c\udfc6 Big doggy\n(prod. Synthetic & kaviklub)\n(Big dog, Jackets on, Outside)",
         "Notes\n(Join the Discord if we missed anything)": "Previewed by Yeat in an Instagram Live on March 3, 2024. Track title seemingly confirmed via a leaked Instagram groupchat consisting of Yeat and fanpages on August 22, 2024.",
@@ -22437,21 +22452,6 @@
         "Available Length": "Partial",
         "Quality": "Recording",
         "Link(s)": "https://pillows.su/f/ac5470cf26ce06527d4db37a9a6b500c",
-        "Category": "Recent"
-    },
-    {
-        "Era": "LYFESTYLE [V2]",
-        "Name": "\ud83c\udfc6 GODAMNIT [V1]\n(prod. Rex Kudo)\n(GODDAMNIT, Everything)",
-        "Notes\n(Join the Discord if we missed anything)": "Original version of \"GODAMNIT,\" previewed by Yeat in an Instagram Live on March 3, 2024. This version lacks drums.",
-        "Track Length": "",
-        "File\nDate": "",
-        "First Preview": "Mar 3, 2024",
-        "Leak\nDate": "Mar 3, 2024",
-        "OG File Leak Date": "",
-        "Type": "Unknown",
-        "Available Length": "Partial",
-        "Quality": "Recording",
-        "Link(s)": "https://pillows.su/f/4835b222db76aafe526d5cf57f7b6db0",
         "Category": "Recent"
     },
     {
@@ -22809,9 +22809,9 @@
         "Leak\nDate": "Feb 1, 2024",
         "OG File Leak Date": "",
         "Type": "OG File",
-        "Available Length": "Snippet",
-        "Quality": "Recording",
-        "Link(s)": "https://pillows.su/f/21b64d4c22972ba128f195fe751311f7",
+        "Available Length": "Confirmed",
+        "Quality": "Not Available",
+        "Link(s)": "https://pillows.su/f/d1492f5e62403a6d31c04ce202210630",
         "Category": "Recent"
     },
     {
@@ -23957,7 +23957,7 @@
     {
         "Era": "2 Aliv\u00eb",
         "Name": "luh M [V1]\n(prod. Synthetic & Darkboy)\n(Luh m, luh m)",
-        "Notes\n(Join the Discord if we missed anything)": "OG Filename: luh M prod synthetic darkboy\nOriginal completed solo version of track 18 on 2 Aliv\u00eb, \"Luh m,\" prior to SeptembersRich's feature for final release. Dated September 15, 2021. Contains other minor differences in ad-libs, etc. Previewed by Yeat in an Instagram Lives on September 17, September 25, and October 1, 2021. Filename teased by Yeat while previewing \"No f\u00ebelingz\" in an Instagram post on October 7, 2021.",
+        "Notes\n(Join the Discord if we missed anything)": "OG Filename: luh M prod synthetic darkboy\nOriginal completed solo version of track 18 on 2 Aliv\u00eb, \"Luh m,\" prior to SeptembersRich's feature for final release. Dated September 15, 2021. Contains other minor differences in ad-libs and no reversed outro. Previewed by Yeat in an Instagram Lives on September 17, September 25, and October 1, 2021. Filename teased by Yeat while previewing \"No f\u00ebelingz\" in an Instagram post on October 7, 2021.",
         "Track Length": "2:16",
         "File\nDate": "Sep 15, 2021",
         "First Preview": "Sep 17, 2021",
@@ -25697,7 +25697,7 @@
     {
         "Era": "4L with us",
         "Name": "\u2728 Rackz IN\n(prod. ExotikLyfe & 100PRCNT)\n(Racks IN)",
-        "Notes\n(Join the Discord if we missed anything)": "OG Filename: Rackz IN (prod. exotik)\nDated March 20, 2021. Originally considered for 4L. Filename teased by Yeat while previewing \"Stood Taller\" in an Instagram post on March 27, 2021. Uses a remixed version of the instrumental for track 6 on Aliv\u00eb, \"Tr\u00ebndy.\"",
+        "Notes\n(Join the Discord if we missed anything)": "OG Filename: Rackz IN (prod. exotik)\nDated March 20, 2021. Uses a remixed version of the instrumental for track 6 on Aliv\u00eb, \"Tr\u00ebndy.\" Originally considered for 4L. Filename teased by Yeat while previewing \"Stood Taller\" in an Instagram post on March 27, 2021.",
         "Track Length": "2:43",
         "File\nDate": "Mar 20, 2021",
         "First Preview": "",
@@ -33991,17 +33991,17 @@
     },
     {
         "Era": "2093",
-        "Name": "shade [V1]\n(prod. Synthetic, Ninetyniiine, Keyon Christ, zamorrahhh, upmadeit, hitgirl & Perdu)\n(Shade, Is It Bad)",
-        "Notes\n(Join the Discord if we missed anything)": "OG file for track 11 on 2093, \"Shade.\" Instrumental created on January 26, 2024 and sent to Yeat on January 30, 2024. Previewed by Yeat in an Instagram Live on February 1, 2024. Producer upmadeit stated in a livestream on or before March 27, 2024 that the track was recorded the day before it was previewed and was added to the tracklist the day of the preview.",
+        "Name": "\ud83c\udfc6 GODAMNIT [V1]\n(prod. Rex Kudo)\n(GODDAMNIT, Everything)",
+        "Notes\n(Join the Discord if we missed anything)": "Original version of \"GODAMNIT,\" previewed by Yeat in an Instagram Live on March 3, 2024. This version lacks drums. Unconfirmed whether recorded before or after the release of 2093.",
         "Track Length": "",
-        "File\nDate": "Jan 31, 2024",
-        "First Preview": "Feb 1, 2024",
-        "Leak\nDate": "Feb 1, 2024",
+        "File\nDate": "",
+        "First Preview": "Mar 3, 2024",
+        "Leak\nDate": "Mar 3, 2024",
         "OG File Leak Date": "",
-        "Type": "OG File",
-        "Available Length": "Snippet",
+        "Type": "Unknown",
+        "Available Length": "Partial",
         "Quality": "Recording",
-        "Link(s)": "https://pillows.su/f/21b64d4c22972ba128f195fe751311f7",
+        "Link(s)": "https://pillows.su/f/4835b222db76aafe526d5cf57f7b6db0",
         "Category": "Snippets/Partials"
     },
     {
@@ -34122,21 +34122,6 @@
         "Available Length": "Snippet",
         "Quality": "High Quality",
         "Link(s)": "https://pillows.su/f/19e66ecd5163c10d1c1b072dda8086c5",
-        "Category": "Snippets/Partials"
-    },
-    {
-        "Era": "LYFESTYLE [V2]",
-        "Name": "\ud83c\udfc6 GODAMNIT [V1]\n(prod. Rex Kudo)\n(GODDAMNIT, Everything)",
-        "Notes\n(Join the Discord if we missed anything)": "Original version of \"GODAMNIT,\" previewed by Yeat in an Instagram Live on March 3, 2024. This version lacks drums.",
-        "Track Length": "",
-        "File\nDate": "",
-        "First Preview": "Mar 3, 2024",
-        "Leak\nDate": "Mar 3, 2024",
-        "OG File Leak Date": "",
-        "Type": "Unknown",
-        "Available Length": "Partial",
-        "Quality": "Recording",
-        "Link(s)": "https://pillows.su/f/4835b222db76aafe526d5cf57f7b6db0",
         "Category": "Snippets/Partials"
     },
     {
@@ -40592,7 +40577,7 @@
     {
         "Era": "nan",
         "Name": "\u2728 Rackz IN\n(prod. ExotikLyfe & 100PRCNT)\n(Racks IN)",
-        "Notes\n(Join the Discord if we missed anything)": "OG Filename: Rackz IN (prod. exotik)\nDated March 20, 2021. Originally considered for 4L. Filename teased by Yeat while previewing \"Stood Taller\" in an Instagram post on March 27, 2021. Uses a remixed version of the instrumental for track 6 on Aliv\u00eb, \"Tr\u00ebndy.\"",
+        "Notes\n(Join the Discord if we missed anything)": "OG Filename: Rackz IN (prod. exotik)\nDated March 20, 2021. Uses a remixed version of the instrumental for track 6 on Aliv\u00eb, \"Tr\u00ebndy.\" Originally considered for 4L. Filename teased by Yeat while previewing \"Stood Taller\" in an Instagram post on March 27, 2021.",
         "Track Length": "2:43",
         "File\nDate": "Mar 20, 2021",
         "First Preview": "",
@@ -43202,7 +43187,7 @@
     {
         "Era": "nan",
         "Name": "luh M [V1]\n(prod. Synthetic & Darkboy)\n(Luh m, luh m)",
-        "Notes\n(Join the Discord if we missed anything)": "OG Filename: luh M prod synthetic darkboy\nOriginal completed solo version of track 18 on 2 Aliv\u00eb, \"Luh m,\" prior to SeptembersRich's feature for final release. Dated September 15, 2021. Contains other minor differences in ad-libs, etc. Previewed by Yeat in an Instagram Lives on September 17, September 25, and October 1, 2021. Filename teased by Yeat while previewing \"No f\u00ebelingz\" in an Instagram post on October 7, 2021.",
+        "Notes\n(Join the Discord if we missed anything)": "OG Filename: luh M prod synthetic darkboy\nOriginal completed solo version of track 18 on 2 Aliv\u00eb, \"Luh m,\" prior to SeptembersRich's feature for final release. Dated September 15, 2021. Contains other minor differences in ad-libs and no reversed outro. Previewed by Yeat in an Instagram Lives on September 17, September 25, and October 1, 2021. Filename teased by Yeat while previewing \"No f\u00ebelingz\" in an Instagram post on October 7, 2021.",
         "Track Length": "2:16",
         "File\nDate": "Sep 15, 2021",
         "First Preview": "Sep 17, 2021",
@@ -52644,9 +52629,9 @@
         "Leak\nDate": "Feb 1, 2024",
         "OG File Leak Date": "",
         "Type": "OG File",
-        "Available Length": "Snippet",
-        "Quality": "Recording",
-        "Link(s)": "https://pillows.su/f/21b64d4c22972ba128f195fe751311f7",
+        "Available Length": "Confirmed",
+        "Quality": "Not Available",
+        "Link(s)": "https://pillows.su/f/d1492f5e62403a6d31c04ce202210630",
         "Category": "OG Files (Released)"
     },
     {
@@ -57617,7 +57602,7 @@
     {
         "Era": "4L with us",
         "Name": "\u2728 Rackz IN\n(prod. ExotikLyfe & 100PRCNT)\n(Racks IN)",
-        "Notes\n(Join the Discord if we missed anything)": "OG Filename: Rackz IN (prod. exotik)\nDated March 20, 2021. Originally considered for 4L. Filename teased by Yeat while previewing \"Stood Taller\" in an Instagram post on March 27, 2021. Uses a remixed version of the instrumental for track 6 on Aliv\u00eb, \"Tr\u00ebndy.\"",
+        "Notes\n(Join the Discord if we missed anything)": "OG Filename: Rackz IN (prod. exotik)\nDated March 20, 2021. Uses a remixed version of the instrumental for track 6 on Aliv\u00eb, \"Tr\u00ebndy.\" Originally considered for 4L. Filename teased by Yeat while previewing \"Stood Taller\" in an Instagram post on March 27, 2021.",
         "Track Length": "2:43",
         "File\nDate": "Mar 20, 2021",
         "First Preview": "",
@@ -60212,7 +60197,7 @@
     {
         "Era": "2 Aliv\u00eb",
         "Name": "luh M [V1]\n(prod. Synthetic & Darkboy)\n(Luh m, luh m)",
-        "Notes\n(Join the Discord if we missed anything)": "OG Filename: luh M prod synthetic darkboy\nOriginal completed solo version of track 18 on 2 Aliv\u00eb, \"Luh m,\" prior to SeptembersRich's feature for final release. Dated September 15, 2021. Contains other minor differences in ad-libs, etc. Previewed by Yeat in an Instagram Lives on September 17, September 25, and October 1, 2021. Filename teased by Yeat while previewing \"No f\u00ebelingz\" in an Instagram post on October 7, 2021.",
+        "Notes\n(Join the Discord if we missed anything)": "OG Filename: luh M prod synthetic darkboy\nOriginal completed solo version of track 18 on 2 Aliv\u00eb, \"Luh m,\" prior to SeptembersRich's feature for final release. Dated September 15, 2021. Contains other minor differences in ad-libs and no reversed outro. Previewed by Yeat in an Instagram Lives on September 17, September 25, and October 1, 2021. Filename teased by Yeat while previewing \"No f\u00ebelingz\" in an Instagram post on October 7, 2021.",
         "Track Length": "2:16",
         "File\nDate": "Sep 15, 2021",
         "First Preview": "Sep 17, 2021",
@@ -60924,9 +60909,9 @@
         "Leak\nDate": "Feb 1, 2024",
         "OG File Leak Date": "",
         "Type": "OG File",
-        "Available Length": "Snippet",
-        "Quality": "Recording",
-        "Link(s)": "https://pillows.su/f/21b64d4c22972ba128f195fe751311f7",
+        "Available Length": "Confirmed",
+        "Quality": "Not Available",
+        "Link(s)": "https://pillows.su/f/d1492f5e62403a6d31c04ce202210630",
         "Category": "File Dates"
     },
     {
